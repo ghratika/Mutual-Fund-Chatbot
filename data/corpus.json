@@ -4,8 +4,8 @@
     "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Mid Cap",
-    "nav": 232.014,
-    "nav_date": "27-Nov-2026",
+    "nav": 233.618,
+    "nav_date": "01-Dec-2026",
     "expense_ratio": "0.73",
     "exit_load": "Exit load of 1% if redeemed within 1 year.",
     "min_sip": 100,
@@ -25,22 +25,22 @@
         "education": "Mr. Dhruv has done B.Com, CA and CFA",
         "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
         "date_from": "2023-06-21T18:30:00.000Z",
-        "funds_managed_count": 42
+        "funds_managed_count": 41
       }
     ],
     "aum": 100687.07,
-    "return_1m": 7.35,
-    "return_6m": 3.77,
-    "return_1y": 2.62
+    "return_1m": 8.57,
+    "return_6m": 5.95,
+    "return_1y": 3.71
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Large Cap",
-    "nav": 1283.744,
-    "nav_date": "27-Nov-2026",
-    "expense_ratio": "0.99",
+    "nav": 1299.188,
+    "nav_date": "01-Dec-2026",
+    "expense_ratio": "0.98",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": 100,
     "riskometer": "Moderately High Riskometer",
@@ -59,21 +59,21 @@
         "education": "Mr. Dhruv has done B.Com, CA and CFA",
         "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
         "date_from": "2023-06-21T18:30:00.000Z",
-        "funds_managed_count": 42
+        "funds_managed_count": 41
       }
     ],
     "aum": 37466.3,
-    "return_1m": 11.79,
-    "return_6m": 7.57,
-    "return_1y": 0.21
+    "return_1m": 12.24,
+    "return_6m": 11.27,
+    "return_1y": 1.98
   },
   {
     "scheme_name": "HDFC Small Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Small Cap",
-    "nav": 155.445,
-    "nav_date": "27-Nov-2026",
+    "nav": 156.254,
+    "nav_date": "01-Dec-2026",
     "expense_ratio": "0.79",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": 100,
@@ -82,32 +82,39 @@
     "description": "The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.",
     "fund_managers": [
       {
-        "name": "Dhruv Muchhal",
-        "education": "Mr. Dhruv has done B.Com, CA and CFA",
-        "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-        "date_from": "2023-06-21T18:30:00.000Z",
-        "funds_managed_count": 42
-      },
-      {
         "name": "Chirag Setalvad",
         "education": "Mr. Setalvad is a B. Sc and MBA from University of North Carolina.",
         "experience": "Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.",
         "date_from": "2014-06-27T18:30:00.000Z",
         "funds_managed_count": 6
+      },
+      {
+        "name": "Gopal Agrawal",
+        "education": "Mr.Agrawal is a  B.E and MBM.",
+        "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+        "date_from": "2026-08-31T18:30:00.000Z",
+        "funds_managed_count": 8
+      },
+      {
+        "name": "Harish Bihani",
+        "education": "Mr. Bihani has done MBA in Finance",
+        "experience": "Prior to joining HDFC Mutual Fund, he has worked with Kotak Mutual Fund, ICICI Prudential Mutual Fund, SBI Mutual Fund, Kotak Instituitional Equities, CIMB Securities, RBS Equities India Pvt. Ltd., Indiabulls Securities Ltd. and Reliance Equities International Pvt. Ltd.",
+        "date_from": "2026-11-30T18:30:00.000Z",
+        "funds_managed_count": 1
       }
     ],
     "aum": 38960.36,
-    "return_1m": 3.14,
-    "return_6m": 1.19,
-    "return_1y": -3.09
+    "return_1m": 4.84,
+    "return_6m": 2.56,
+    "return_1y": -3
   },
   {
     "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
     "url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
     "category": "Commodities",
     "sub_category": "Gold",
-    "nav": 39.0731,
-    "nav_date": "27-Nov-2026",
+    "nav": 38.6819,
+    "nav_date": "01-Dec-2026",
     "expense_ratio": "0.2",
     "exit_load": "Exit load of 1%, if redeemed within 15 days.",
     "min_sip": 0,
@@ -131,18 +138,18 @@
       }
     ],
     "aum": 11488.11,
-    "return_1m": -10.4,
-    "return_6m": -19.75,
-    "return_1y": -0.62
+    "return_1m": -11.11,
+    "return_6m": -20.35,
+    "return_1y": -2.06
   },
   {
     "scheme_name": "HDFC Defence Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Thematic",
-    "nav": 30.832,
-    "nav_date": "27-Nov-2026",
-    "expense_ratio": "0.89",
+    "nav": 32.247,
+    "nav_date": "01-Dec-2026",
+    "expense_ratio": "0.88",
     "exit_load": "Exit load of 1%, if redeemed within 1 year.",
     "min_sip": 100,
     "riskometer": "Very High",
@@ -161,7 +168,7 @@
         "education": "Mr. Dhruv has done B.Com, CA and CFA",
         "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
         "date_from": "2023-06-21T18:30:00.000Z",
-        "funds_managed_count": 42
+        "funds_managed_count": 41
       },
       {
         "name": "Rahul Baijal",
@@ -172,8 +179,8 @@
       }
     ],
     "aum": 11130.7,
-    "return_1m": 5.71,
-    "return_6m": 5.55,
-    "return_1y": 25.31
+    "return_1m": 9.52,
+    "return_6m": 9.81,
+    "return_1y": 28.33
   }
 ]
