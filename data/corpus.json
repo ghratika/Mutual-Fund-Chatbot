@@ -4,8 +4,8 @@
     "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Mid Cap",
-    "nav": 233.618,
-    "nav_date": "01-Dec-2026",
+    "nav": 231.43,
+    "nav_date": "02-Dec-2026",
     "expense_ratio": "0.73",
     "exit_load": "Exit load of 1% if redeemed within 1 year.",
     "min_sip": 100,
@@ -29,17 +29,17 @@
       }
     ],
     "aum": 100687.07,
-    "return_1m": 8.57,
-    "return_6m": 5.95,
-    "return_1y": 3.71
+    "return_1m": 6.05,
+    "return_6m": 5.35,
+    "return_1y": 2.45
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Large Cap",
-    "nav": 1299.188,
-    "nav_date": "01-Dec-2026",
+    "nav": 1287.568,
+    "nav_date": "02-Dec-2026",
     "expense_ratio": "0.98",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": 100,
@@ -63,17 +63,17 @@
       }
     ],
     "aum": 37466.3,
-    "return_1m": 12.24,
-    "return_6m": 11.27,
-    "return_1y": 1.98
+    "return_1m": 9.46,
+    "return_6m": 10.71,
+    "return_1y": 1.09
   },
   {
     "scheme_name": "HDFC Small Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Small Cap",
-    "nav": 156.254,
-    "nav_date": "01-Dec-2026",
+    "nav": 155.584,
+    "nav_date": "02-Dec-2026",
     "expense_ratio": "0.79",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": 100,
@@ -104,17 +104,17 @@
       }
     ],
     "aum": 38960.36,
-    "return_1m": 4.84,
-    "return_6m": 2.56,
-    "return_1y": -3
+    "return_1m": 3.36,
+    "return_6m": 2.32,
+    "return_1y": -3.1
   },
   {
     "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
     "url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
     "category": "Commodities",
     "sub_category": "Gold",
-    "nav": 38.6819,
-    "nav_date": "01-Dec-2026",
+    "nav": 38.5576,
+    "nav_date": "02-Dec-2026",
     "expense_ratio": "0.2",
     "exit_load": "Exit load of 1%, if redeemed within 15 days.",
     "min_sip": 0,
@@ -138,17 +138,17 @@
       }
     ],
     "aum": 11488.11,
-    "return_1m": -11.11,
-    "return_6m": -20.35,
-    "return_1y": -2.06
+    "return_1m": -9.33,
+    "return_6m": -21.08,
+    "return_1y": -3.56
   },
   {
     "scheme_name": "HDFC Defence Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Thematic",
-    "nav": 32.247,
-    "nav_date": "01-Dec-2026",
+    "nav": 32.127,
+    "nav_date": "02-Dec-2026",
     "expense_ratio": "0.88",
     "exit_load": "Exit load of 1%, if redeemed within 1 year.",
     "min_sip": 100,
@@ -179,8 +179,8 @@
       }
     ],
     "aum": 11130.7,
-    "return_1m": 9.52,
-    "return_6m": 9.81,
-    "return_1y": 28.33
+    "return_1m": 10.16,
+    "return_6m": 12.95,
+    "return_1y": 31.13
   }
 ]
