@@ -4,8 +4,8 @@
     "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Mid Cap",
-    "nav": 231.181,
-    "nav_date": "03-Dec-2026",
+    "nav": 231.595,
+    "nav_date": "04-Dec-2026",
     "expense_ratio": "0.73",
     "exit_load": "Exit load of 1% if redeemed within 1 year.",
     "min_sip": 100,
@@ -18,7 +18,7 @@
         "education": "Mr. Setalvad is a B. Sc and MBA from University of North Carolina.",
         "experience": "Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.",
         "date_from": "2012-12-31T18:30:00.000Z",
-        "funds_managed_count": 6
+        "funds_managed_count": 7
       },
       {
         "name": "Dhruv Muchhal",
@@ -29,18 +29,18 @@
       }
     ],
     "aum": 100687.07,
-    "return_1m": 5.04,
-    "return_6m": 5.52,
-    "return_1y": 3.12
+    "return_1m": 3.79,
+    "return_6m": 5.3,
+    "return_1y": 3.27
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Large Cap",
-    "nav": 1286.73,
-    "nav_date": "03-Dec-2026",
-    "expense_ratio": "0.98",
+    "nav": 1286.988,
+    "nav_date": "04-Dec-2026",
+    "expense_ratio": "1.0",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": 100,
     "riskometer": "Moderately High Riskometer",
@@ -63,17 +63,17 @@
       }
     ],
     "aum": 37466.3,
-    "return_1m": 7.45,
-    "return_6m": 10.55,
-    "return_1y": 1.31
+    "return_1m": 6.62,
+    "return_6m": 10.35,
+    "return_1y": 1.24
   },
   {
     "scheme_name": "HDFC Small Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Small Cap",
-    "nav": 156.321,
-    "nav_date": "03-Dec-2026",
+    "nav": 156.455,
+    "nav_date": "04-Dec-2026",
     "expense_ratio": "0.79",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": 100,
@@ -86,14 +86,14 @@
         "education": "Mr. Setalvad is a B. Sc and MBA from University of North Carolina.",
         "experience": "Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.",
         "date_from": "2014-06-27T18:30:00.000Z",
-        "funds_managed_count": 6
+        "funds_managed_count": 7
       },
       {
         "name": "Gopal Agrawal",
         "education": "Mr.Agrawal is a  B.E and MBM.",
         "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
         "date_from": "2026-08-31T18:30:00.000Z",
-        "funds_managed_count": 8
+        "funds_managed_count": 9
       },
       {
         "name": "Harish Bihani",
@@ -104,17 +104,17 @@
       }
     ],
     "aum": 38960.36,
-    "return_1m": 4.06,
-    "return_6m": 2.85,
-    "return_1y": -2.22
+    "return_1m": 2.54,
+    "return_6m": 2.8,
+    "return_1y": -1.85
   },
   {
     "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
     "url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
     "category": "Commodities",
     "sub_category": "Gold",
-    "nav": 39.0864,
-    "nav_date": "03-Dec-2026",
+    "nav": 38.7104,
+    "nav_date": "04-Dec-2026",
     "expense_ratio": "0.2",
     "exit_load": "Exit load of 1%, if redeemed within 15 days.",
     "min_sip": 0,
@@ -138,18 +138,18 @@
       }
     ],
     "aum": 11488.11,
-    "return_1m": -8.02,
-    "return_6m": -18.86,
-    "return_1y": -2.73
+    "return_1m": -11.74,
+    "return_6m": -20.11,
+    "return_1y": -3.39
   },
   {
     "scheme_name": "HDFC Defence Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Thematic",
-    "nav": 32.461,
-    "nav_date": "03-Dec-2026",
-    "expense_ratio": "0.88",
+    "nav": 32.181,
+    "nav_date": "04-Dec-2026",
+    "expense_ratio": "0.89",
     "exit_load": "Exit load of 1%, if redeemed within 1 year.",
     "min_sip": 100,
     "riskometer": "Very High",
@@ -179,8 +179,8 @@
       }
     ],
     "aum": 11130.7,
-    "return_1m": 9.34,
-    "return_6m": 13.4,
-    "return_1y": 34.68
+    "return_1m": 6.25,
+    "return_6m": 12.07,
+    "return_1y": 33.2
   }
 ]
