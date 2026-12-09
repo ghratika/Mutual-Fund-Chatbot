@@ -4,8 +4,8 @@
     "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Mid Cap",
-    "nav": 233.531,
-    "nav_date": "07-Dec-2026",
+    "nav": 234.93,
+    "nav_date": "09-Dec-2026",
     "expense_ratio": "0.73",
     "exit_load": "Exit load of 1% if redeemed within 1 year.",
     "min_sip": 100,
@@ -21,25 +21,32 @@
         "funds_managed_count": 7
       },
       {
-        "name": "Dhruv Muchhal",
-        "education": "Mr. Dhruv has done B.Com, CA and CFA",
-        "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-        "date_from": "2023-06-21T18:30:00.000Z",
-        "funds_managed_count": 41
+        "name": "Bhagyesh Kagalkar",
+        "education": "Mr. Kagalkar is a B.E. (Production) and MMS (Finance)",
+        "experience": "Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+        "date_from": "2026-08-25T18:30:00.000Z",
+        "funds_managed_count": 26
+      },
+      {
+        "name": "Gopal Agrawal",
+        "education": "Mr.Agrawal is a  B.E and MBM.",
+        "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+        "date_from": "2026-08-31T18:30:00.000Z",
+        "funds_managed_count": 47
       }
     ],
     "aum": 100687.07,
-    "return_1m": 3.31,
-    "return_6m": 5.99,
-    "return_1y": 3.92
+    "return_1m": 3.7,
+    "return_6m": 7.52,
+    "return_1y": 5.83
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Large Cap",
-    "nav": 1289.73,
-    "nav_date": "07-Dec-2026",
+    "nav": 1294.669,
+    "nav_date": "09-Dec-2026",
     "expense_ratio": "1.0",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": 100,
@@ -55,25 +62,32 @@
         "funds_managed_count": 3
       },
       {
-        "name": "Dhruv Muchhal",
-        "education": "Mr. Dhruv has done B.Com, CA and CFA",
-        "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-        "date_from": "2023-06-21T18:30:00.000Z",
-        "funds_managed_count": 41
+        "name": "Bhagyesh Kagalkar",
+        "education": "Mr. Kagalkar is a B.E. (Production) and MMS (Finance)",
+        "experience": "Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+        "date_from": "2026-08-25T18:30:00.000Z",
+        "funds_managed_count": 26
+      },
+      {
+        "name": "Gopal Agrawal",
+        "education": "Mr.Agrawal is a  B.E and MBM.",
+        "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+        "date_from": "2026-08-31T18:30:00.000Z",
+        "funds_managed_count": 47
       }
     ],
     "aum": 37466.3,
-    "return_1m": 2.59,
-    "return_6m": 10.72,
-    "return_1y": 0.96
+    "return_1m": 2.85,
+    "return_6m": 12.06,
+    "return_1y": 2.23
   },
   {
     "scheme_name": "HDFC Small Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Small Cap",
-    "nav": 157.254,
-    "nav_date": "07-Dec-2026",
+    "nav": 157.902,
+    "nav_date": "09-Dec-2026",
     "expense_ratio": "0.79",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": 100,
@@ -93,7 +107,7 @@
         "education": "Mr.Agrawal is a  B.E and MBM.",
         "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
         "date_from": "2026-08-31T18:30:00.000Z",
-        "funds_managed_count": 9
+        "funds_managed_count": 47
       },
       {
         "name": "Harish Bihani",
@@ -101,20 +115,27 @@
         "experience": "Prior to joining HDFC Mutual Fund, he has worked with Kotak Mutual Fund, ICICI Prudential Mutual Fund, SBI Mutual Fund, Kotak Instituitional Equities, CIMB Securities, RBS Equities India Pvt. Ltd., Indiabulls Securities Ltd. and Reliance Equities International Pvt. Ltd.",
         "date_from": "2026-11-30T18:30:00.000Z",
         "funds_managed_count": 1
+      },
+      {
+        "name": "Bhagyesh Kagalkar",
+        "education": "Mr. Kagalkar is a B.E. (Production) and MMS (Finance)",
+        "experience": "Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+        "date_from": "2026-08-25T18:30:00.000Z",
+        "funds_managed_count": 26
       }
     ],
     "aum": 38960.36,
-    "return_1m": 3.34,
-    "return_6m": 3,
-    "return_1y": -0.73
+    "return_1m": 3.49,
+    "return_6m": 4.5,
+    "return_1y": 1.06
   },
   {
     "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
     "url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
     "category": "Commodities",
     "sub_category": "Gold",
-    "nav": 39.994,
-    "nav_date": "07-Dec-2026",
+    "nav": 39.8148,
+    "nav_date": "09-Dec-2026",
     "expense_ratio": "0.2",
     "exit_load": "Exit load of 1%, if redeemed within 15 days.",
     "min_sip": 0,
@@ -138,17 +159,17 @@
       }
     ],
     "aum": 11488.11,
-    "return_1m": -8.7,
-    "return_6m": -17.02,
-    "return_1y": -0.79
+    "return_1m": -9.08,
+    "return_6m": -15.05,
+    "return_1y": -1.17
   },
   {
     "scheme_name": "HDFC Defence Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
     "category": "Equity",
     "sub_category": "Thematic",
-    "nav": 32.323,
-    "nav_date": "07-Dec-2026",
+    "nav": 32.606,
+    "nav_date": "09-Dec-2026",
     "expense_ratio": "0.89",
     "exit_load": "Exit load of 1%, if redeemed within 1 year.",
     "min_sip": 100,
@@ -161,14 +182,7 @@
         "education": "Mr. Ranjan is B.E(Computer Science) and PGDBM (Finance).",
         "experience": "He has over 14 years of experience in equity research.",
         "date_from": "2025-04-17T18:30:00.000Z",
-        "funds_managed_count": 4
-      },
-      {
-        "name": "Dhruv Muchhal",
-        "education": "Mr. Dhruv has done B.Com, CA and CFA",
-        "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-        "date_from": "2023-06-21T18:30:00.000Z",
-        "funds_managed_count": 41
+        "funds_managed_count": 3
       },
       {
         "name": "Rahul Baijal",
@@ -176,11 +190,25 @@
         "experience": "Prior to joining HDFC Mutual Fund, he has worked with Sundaram Mutual Fund, Bharti AXA Life Insurance, TVF Capital, HSBC Securities, Credit Suisse Securities & Standard Chartered Bank.",
         "date_from": "2025-04-17T18:30:00.000Z",
         "funds_managed_count": 3
+      },
+      {
+        "name": "Bhagyesh Kagalkar",
+        "education": "Mr. Kagalkar is a B.E. (Production) and MMS (Finance)",
+        "experience": "Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+        "date_from": "2026-08-25T18:30:00.000Z",
+        "funds_managed_count": 26
+      },
+      {
+        "name": "Gopal Agrawal",
+        "education": "Mr.Agrawal is a  B.E and MBM.",
+        "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+        "date_from": "2026-08-31T18:30:00.000Z",
+        "funds_managed_count": 47
       }
     ],
     "aum": 11130.7,
-    "return_1m": 8.9,
-    "return_6m": 12.56,
-    "return_1y": 34.59
+    "return_1m": 10.39,
+    "return_6m": 15.37,
+    "return_1y": 41.61
   }
 ]
