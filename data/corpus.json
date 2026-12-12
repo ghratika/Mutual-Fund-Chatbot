@@ -36,9 +36,9 @@
       }
     ],
     "aum": 109847.79,
-    "return_1m": 2.52,
-    "return_6m": 6.55,
-    "return_1y": 5.28
+    "return_1m": 1.65,
+    "return_6m": 7.63,
+    "return_1y": 5.29
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
@@ -77,9 +77,9 @@
       }
     ],
     "aum": 41863.23,
-    "return_1m": 2.03,
-    "return_6m": 10.94,
-    "return_1y": 2.01
+    "return_1m": 2.38,
+    "return_6m": 12.13,
+    "return_1y": 2.65
   },
   {
     "scheme_name": "HDFC Small Cap Fund Direct Growth",
@@ -125,9 +125,9 @@
       }
     ],
     "aum": 40825.89,
-    "return_1m": 1.89,
-    "return_6m": 3.33,
-    "return_1y": 0.04
+    "return_1m": 0.61,
+    "return_6m": 3.83,
+    "return_1y": -0.41
   },
   {
     "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
@@ -159,9 +159,9 @@
       }
     ],
     "aum": 10098.54,
-    "return_1m": -9.79,
-    "return_6m": -13.1,
-    "return_1y": -0.86
+    "return_1m": -9.46,
+    "return_6m": -12.48,
+    "return_1y": -2.53
   },
   {
     "scheme_name": "HDFC Defence Fund Direct Growth",
@@ -207,8 +207,8 @@
       }
     ],
     "aum": 12530.79,
-    "return_1m": 8.9,
-    "return_6m": 14.61,
-    "return_1y": 40.87
+    "return_1m": 7.75,
+    "return_6m": 16.9,
+    "return_1y": 39.79
   }
 ]
