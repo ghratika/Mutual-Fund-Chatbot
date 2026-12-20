@@ -38,7 +38,7 @@
     "aum": 109847.79,
     "return_1m": 3.15,
     "return_6m": 4.52,
-    "return_1y": 5.54
+    "return_1y": 6.16
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
@@ -79,7 +79,7 @@
     "aum": 41863.23,
     "return_1m": 2.47,
     "return_6m": 7.1,
-    "return_1y": 2.61
+    "return_1y": 2.81
   },
   {
     "scheme_name": "HDFC Small Cap Fund Direct Growth",
@@ -127,7 +127,7 @@
     "aum": 40825.89,
     "return_1m": 1.57,
     "return_6m": -0.13,
-    "return_1y": -0.34
+    "return_1y": 0.6
   },
   {
     "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
@@ -161,7 +161,7 @@
     "aum": 10098.54,
     "return_1m": -4.82,
     "return_6m": -16.12,
-    "return_1y": -6.27
+    "return_1y": -6.95
   },
   {
     "scheme_name": "HDFC Defence Fund Direct Growth",
@@ -170,7 +170,7 @@
     "sub_category": "Thematic",
     "nav": 33.131,
     "nav_date": "18-Dec-2026",
-    "expense_ratio": "0.89",
+    "expense_ratio": "0.88",
     "exit_load": "Exit load of 1%, if redeemed within 1 year.",
     "min_sip": 100,
     "riskometer": "Very High",
@@ -209,6 +209,6 @@
     "aum": 12530.79,
     "return_1m": 11.65,
     "return_6m": 9.57,
-    "return_1y": 43.12
+    "return_1y": 44.76
   }
 ]
